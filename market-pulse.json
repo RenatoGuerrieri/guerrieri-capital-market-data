@@ -2,7 +2,7 @@
   "schema": 1,
   "source": "Financial Modeling Prep",
   "sourceUrl": "https://site.financialmodelingprep.com/developer/docs/stable/quote",
-  "generatedAt": "2026-12-25T19:32:19Z",
+  "generatedAt": "2026-12-25T23:40:22Z",
   "label": "Market context",
   "notice": "Cached quote snapshot. Delayed data; not investment advice.",
   "instruments": [
@@ -71,9 +71,9 @@
       "label": "EUR/USD",
       "type": "FX",
       "decimals": 4,
-      "price": 1.07158,
-      "change": 0.00398165,
-      "changePercent": 0.37295,
+      "price": 1.07043,
+      "change": 0.0028346,
+      "changePercent": 0.26551,
       "sourceName": "EUR/USD",
       "exchange": null,
       "timestamp": null
@@ -132,8 +132,8 @@
       "type": "Commodity",
       "decimals": 2,
       "price": 80.63,
-      "change": -0.66,
-      "changePercent": -0.81191,
+      "change": 0.0,
+      "changePercent": 0.0,
       "sourceName": "WTI",
       "exchange": null,
       "timestamp": null
