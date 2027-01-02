@@ -2,7 +2,7 @@
   "schema": 1,
   "source": "Financial Modeling Prep",
   "sourceUrl": "https://site.financialmodelingprep.com/developer/docs/stable/quote",
-  "generatedAt": "2027-01-01T21:56:22Z",
+  "generatedAt": "2027-01-02T02:25:51Z",
   "label": "Market context",
   "notice": "Cached quote snapshot. Delayed data; not investment advice.",
   "instruments": [
@@ -71,9 +71,9 @@
       "label": "EUR/USD",
       "type": "FX",
       "decimals": 4,
-      "price": 1.05519,
-      "change": -0.00459376,
-      "changePercent": -0.43346,
+      "price": 1.05441,
+      "change": -0.0053726,
+      "changePercent": -0.50695,
       "sourceName": "EUR/USD",
       "exchange": null,
       "timestamp": null
